@@ -4,7 +4,7 @@ import './Footer.css'
 const Footer = () => {
 return <div>
             <footer className='footer'>
-                <p>Copyright ©; 2025 Keshet Melman Hausman. All right received.</p>
+                <p>Copyright © 2026 Keshet Melman Hausman. All rights reserved.</p>
             </footer>
 
         </div>

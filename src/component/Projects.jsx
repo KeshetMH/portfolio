@@ -9,8 +9,12 @@ return <div className='projects-container' id="projects">{/* {id for the Navbar}
         <section className='projects-section'>
                 <div className='project-text'>
                 <h2>Mentora App</h2>
-                <p>This app was my final projects in the end of the bootcamp. It was createed with the goal of make it easy for people to achive their health goals through personalized, AI-driven workout and nutrition plans.
-                After signing up, users provide key information such as their age, weight, height, fitness goals, etc and the AI processes this data and generates a customized plan.
+                <p>MENTORA is my final project from the web development bootcamp. I worked on it as both product owner and developer, with the goal of making it easy for people to reach their health goals through personalized, AI-driven workout and nutrition plans.
+                After signing up, users enter key information such as their age, weight, height and fitness goals, and the AI generates a customized plan.
+                </p>
+                <p>I defined the requirements, user stories and backlog, planned the work in iterations, let people try the app, and changed features based on their feedback.
+                </p>
+                <p>Built with React, JavaScript, HTML and CSS, an AI model, and external exercise and nutrition APIs.
                 </p>
                 </div>
                 <div>

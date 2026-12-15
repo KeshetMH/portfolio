@@ -27,12 +27,12 @@ const Contact = () => {
               };
 return <div className='contact-container' id="contact">{/* {id for the Navbar} */}
                 <h1 className='projects-title'>Contact me</h1>
-                <span>Please fill up the form to keep in touch</span>
+                <span>Please fill in the form to keep in touch, or email me at <a href='mailto:keshet17@gmail.com' className='links'>keshet17@gmail.com</a></span>
                 <form className='contactForm' ref={form} onSubmit={sendEmail}>
                         <input type="text" className='name' placeholder='Your Name' name='your_name'/>
                         <input type="email" className="email" placeholder='Your Email' name='your_email'/>
                         <textarea name='message' className='msg' rows='5' placeholder='Your Message'></textarea>
-                        <button type='sumit' value='Send' className='submitBtn'>Submit</button>
+                        <button type='submit' value='Send' className='submitBtn'>Submit</button>
                 <a href='https://www.linkedin.com/in/keshet-melman-hausman/' target="_blank" rel="noopener noreferrer" className='links'>
                         <img src={linkedinIcon} alt='linkedin' className='link' />
                 </a>

@@ -7,10 +7,10 @@ const Introduction = () => {
 return <div className="intro" id="intro">
         <div className='introContent'>
             <span className='hello'>Hi,</span>
-            <span className='introText'>I'm <span className='introName'>Keshet</span><br />Web Developer</span>
+            <span className='introText'>I'm <span className='introName'>Keshet</span><br />Project Manager<br />&amp; Web Developer</span>
             <a
-                href='./KeshetCV.pdf' // Replace with your file URL or path
-                download='Keshet Melman Hausman CV.pdf' // Optional: the name you want the file to have when downloaded
+                href='./KeshetCV.pdf'
+                download='Keshet Melman Hausman CV.pdf'
                 className="download-button"
                 >
                 <button className='CV'>Download CV</button>
