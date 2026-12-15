@@ -48,3 +48,31 @@
 .projects-title {
     margin-bottom: 4rem;
 }
+
+
+.contact-intro {
+    text-align: center;
+    margin: 0 auto;
+}
+
+.contact-email {
+    color: rgb(192, 10, 192);
+}
+
+.form-message {
+    margin: 0 0 1.5rem;
+    text-align: center;
+}
+
+.form-success {
+    color: #6fdc8c;
+}
+
+.form-error {
+    color: #ff8a8a;
+}
+
+.submitBtn:disabled {
+    opacity: 0.6;
+    cursor: default;
+}
